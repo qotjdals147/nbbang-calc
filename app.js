@@ -664,6 +664,33 @@
     if (last) { last.focus(); last.select(); }
   });
 
+  el('addRound').addEventListener('click', function () {
+    if (state.rounds.length >= MAX_ROUNDS) return;
+    var id = uid('r');
+    var part = {};
+    state.members.forEach(function (m) { part[m.id] = true; });
+    state.rounds.push({
+      id: id,
+      label: (state.rounds.length + 1) + '차',
+      amount: 0,
+      payerId: state.members[0].id,
+      part: part,
+      alcoholOn: false,
+      alcoholMode: 'rate',
+      alcoholValue: 20,
+      adj: {}
+    });
+    saveState();
+    renderRounds();
+    renderResults();
+    var node = document.querySelector('.round[data-rid="' + id + '"]');
+    if (node) {
+      node.scrollIntoView({ block: 'center' });
+      var inp = node.querySelector('input[data-act="amount"]');
+      if (inp) inp.focus();
+    }
+  });
+
   // 모임 이름 / 계좌
   el('meetName').addEventListener('input', function (e) {
     state.title = e.target.value.slice(0, 30);

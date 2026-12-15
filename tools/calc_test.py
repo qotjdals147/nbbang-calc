@@ -8,7 +8,8 @@ os.chdir(ROOT)
 Handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=ROOT)
 class Quiet(socketserver.TCPServer):
     allow_reuse_address = True
-httpd = Quiet(('127.0.0.1', 8771), Handler)
+httpd = Quiet(('127.0.0.1', 0), Handler)
+PORT = httpd.server_address[1]
 threading.Thread(target=httpd.serve_forever, daemon=True).start()
 
 CASES = []
@@ -44,7 +45,7 @@ with sync_playwright() as p:
     page = b.new_page(viewport={'width': 390, 'height': 844})
     errs = []
     page.on('pageerror', lambda e: errs.append(str(e)))
-    page.goto('http://127.0.0.1:8771/index.html', wait_until='load')
+    page.goto('http://127.0.0.1:%d/index.html' % PORT, wait_until='load')
     page.wait_for_timeout(400)
 
     def compute(s):

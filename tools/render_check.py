@@ -10,7 +10,8 @@ os.makedirs(OUT, exist_ok=True)
 Handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=ROOT)
 class Quiet(socketserver.TCPServer):
     allow_reuse_address = True
-httpd = Quiet(('127.0.0.1', 8772), Handler)
+httpd = Quiet(('127.0.0.1', 0), Handler)
+PORT = httpd.server_address[1]
 threading.Thread(target=httpd.serve_forever, daemon=True).start()
 
 errors = []
@@ -24,7 +25,7 @@ with sync_playwright() as p:
     page.on('pageerror', lambda e: errors.append('pageerror: ' + str(e)))
     page.on('console', lambda m: errors.append('console.' + m.type + ': ' + m.text) if m.type == 'error' else None)
     page.on('dialog', lambda d: d.accept())
-    page.goto('http://127.0.0.1:8772/', wait_until='load')
+    page.goto('http://127.0.0.1:%d/' % PORT, wait_until='load')
     page.wait_for_timeout(700)
 
     print('title:', page.title())
@@ -155,14 +156,14 @@ with sync_playwright() as p:
 
     # ── 데스크톱
     p2 = b.new_page(viewport={'width': 1280, 'height': 900})
-    p2.goto('http://127.0.0.1:8772/', wait_until='load')
+    p2.goto('http://127.0.0.1:%d/' % PORT, wait_until='load')
     p2.wait_for_timeout(500)
     p2.screenshot(path=os.path.join(OUT, 'nbbang-calc-desktop-2026-12-15.png'), full_page=True)
     print('desktop scrollWidth', p2.evaluate('document.documentElement.scrollWidth'))
 
     # ── 정적 파일 200
     for path in ('/ads.txt', '/robots.txt', '/sitemap.xml', '/privacy/', '/terms/', '/og.png'):
-        r = p2.request.get('http://127.0.0.1:8772' + path)
+        r = p2.request.get('http://127.0.0.1:%d' % PORT + path)
         print('static', path, r.status, r.headers.get('content-type', '')[:30])
 
     ctx.close(); b.close()
