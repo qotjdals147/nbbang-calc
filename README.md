@@ -68,7 +68,7 @@ zip에는 `index.html`, `styles.css`, `app.js`, `ads.txt`, `robots.txt`, `sitema
 ```bash
 cd apps/nbbang-calc
 zip -r ../../downloads/nbbang-calc-2026-12-30.zip index.html styles.css app.js ads.txt robots.txt \
-  sitemap.xml og.png guide/index.html faq/index.html about/index.html privacy/index.html terms/index.html
+  sitemap.xml og.png google40c25099bad94a85.html guide/index.html faq/index.html about/index.html privacy/index.html terms/index.html
 ```
 
 - 최초: Cloudflare 대시보드 → Workers & Pages → `pages/new/upload`(레거시 Pages 흐름) → zip 업로드 → Deploy site
