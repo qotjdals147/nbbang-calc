@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>자주 묻는 질문 — 엔빵 계산소 모임 정산 계산기</title>
+<meta name="description" content="엔빵 계산소 자주 묻는 질문 14개. 늦참·조기 귀가 처리, 술 안 마신 사람 할인, 최소 이체, 금액 단위와 잔액, 가중치·고정액, 정산 영수증, 저장 방식까지 답했습니다.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://nbbang-calc.pages.dev/faq/">
+<meta name="theme-color" content="#0F766E">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="엔빵 계산소">
+<meta property="og:title" content="자주 묻는 질문 — 엔빵 계산소">
+<meta property="og:description" content="늦참·조기 귀가, 술 안 마신 사람 할인, 최소 이체, 금액 단위와 잔액까지 모임 정산 질문 14개를 정리했습니다.">
+<meta property="og:url" content="https://nbbang-calc.pages.dev/faq/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://nbbang-calc.pages.dev/og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230F766E'/%3E%3Ctext x='50' y='73' font-family='-apple-system,Apple SD Gothic Neo,sans-serif' font-size='50' font-weight='800' fill='%23fff' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="/styles.css">
+<style>
+.doc{max-width:700px;margin:0 auto;padding:20px 16px 70px}
+.doc h1{font-size:clamp(1.6rem,6.5vw,2.1rem);margin:0 0 6px;font-weight:900;letter-spacing:-.8px;line-height:1.2}
+.doc .meta{color:var(--muted);font-size:13px;margin:0 0 22px}
+.doc .qa{padding:18px 0 4px;border-top:1px solid var(--line);margin-top:18px}
+.doc .qa:first-of-type{border-top:0;margin-top:8px}
+.doc h2{font-size:1.02rem;margin:0 0 7px;font-weight:900;letter-spacing:-.3px;line-height:1.5}
+.doc p,.doc li{font-size:14.5px;color:var(--sub);word-break:keep-all;line-height:1.7}
+.doc p{margin:0 0 10px}
+.doc b,.doc strong{color:var(--ink)}
+.doc a{color:var(--accent);font-weight:600}
+.doc .note{background:#f7f9fb;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;margin:18px 0 0}
+.doc .note p{margin:0;font-size:13.5px}
+.doc .related{display:flex;flex-wrap:wrap;gap:6px 14px;margin:18px 0 0;font-size:14px;font-weight:800}
+.doc .related a{text-decoration:none}
+.doc .foot{margin-top:32px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;line-height:1.9}
+.topbar .back,.topbar .brand{text-decoration:none}
+.foot{max-width:none;text-align:left;padding:0}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "FAQPage",
+      "url": "https://nbbang-calc.pages.dev/faq/",
+      "inLanguage": "ko-KR",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "2차에 늦게 온 사람은 어떻게 빼나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "차수마다 참석자 체크가 따로 있습니다. 2차 항목의 ‘이 자리에 있던 사람’에서 그 자리에 실제로 있던 사람만 체크하면 2차에 없던 사람은 1차 몫만 냅니다. 반대로 1차만 하고 먼저 간 사람은 1차 체크만 남기고 2차에서 체크를 풉니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "술 안 마신 사람은 얼마나 덜 내나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "사람 목록에서 이름 옆 버튼을 눌러 ‘술 X’로 바꿔 두고, 해당 차수의 ‘술 안 마신 사람 할인’을 켜면 됩니다. 비율로 정하면 그 차수에서 비음주자의 몫이 정한 비율만큼 줄고 줄어든 금액은 마신 사람들이 나눠 냅니다. 고정 금액으로 정하면 비음주자 1인당 그 금액을 빼고 나머지를 마신 사람들이 나눕니다. 예를 들어 2차 84,000원을 3명이 나누고 비음주자 20% 할인이면 마신 사람 30,000원·비음주자 24,000원이 됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "술 안 마신 사람 할인은 비율과 고정 금액 중 뭘 고르면 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "술값 비중이 큰 모임이면 비율이 계산하기 편하고, ‘맥주 몇 잔만 마셨다’처럼 사람마다 차이가 클 때는 고정 금액이 설명하기 좋습니다. 비율은 비음주자 가중치를 (1 − 비율)로 낮춰 나누고, 고정 금액은 비음주자 몫에서 그 금액을 뺀 뒤 남은 금액을 마신 사람들이 나눕니다. 마시는 사람이 한 명도 없으면 할인을 적용하지 않고 똑같이 나눕니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "최소 이체 정산은 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "사람마다 ‘낸 돈’과 ‘내야 할 돈’의 차액만 남기고 서로 주고받을 금액을 상계해 이체 횟수를 가장 적게 만드는 방식입니다. 결제자와 참석자가 얽혀도 3~4건이면 정리가 끝납니다. 차수마다 결제자에게 그대로 보내는 방식도 고를 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "‘결제자에게 그대로’ 방식은 언제 쓰나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "각 차수의 참석자가 그 차수의 결제자에게 돈을 보내는 방식입니다. 같은 사람에게 보내는 돈은 합산되지만 최소 이체처럼 반대 방향 송금을 상계하지는 않아 이체 건수가 늘어납니다. 누가 어느 차수에 얼마를 냈는지 그대로 보여 주고 싶을 때 쓰면 됩니다. 예를 들어 1차 120,000원(민수 결제), 2차 84,000원(지혜 결제)인 기본 예시는 최소 이체 3건이지만 ‘결제자에게 그대로’는 5건이 됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "4,167원 같은 금액이 나오지 않게 할 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "정산 방식에서 1원·10원·100원 단위와 버림·반올림을 고르면 됩니다. 차수마다 1/n 금액을 그 단위로 맞추고, 맞추고 남거나 모자란 잔돈은 그 차수의 결제자 몫에 넣습니다. 예를 들어 100,000원을 3명이 나누면 1원 단위는 33,333·33,333·33,334원, 100원 단위 버림은 33,300·33,300·33,400원입니다. 그래서 차수 합계는 실제 결제 금액과 항상 똑같습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "밥값만 낸 사람·술값만 낸 사람도 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "차수를 나누면 됩니다. 1차를 밥값, 2차를 술값으로 넣고 각각 결제자와 참석자를 지정하면 밥은 전원이, 술은 그 자리 사람끼리 나눕니다. 한 사람이 두 번 결제했다면 두 차수의 결제자를 같은 사람으로 두면 됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "결제한 사람이 그 차수에 참석하지 않았어도 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "됩니다. 먼저 가서 계산만 하고 온 경우처럼 결제자가 그 차수 참석자에 없어도 결제자로 지정할 수 있습니다. 낸 돈은 인정되고 그 차수 부담은 0원이 됩니다. 이때 잔액이 생기면 그 차수 참석자 중 부담이 가장 큰 사람 몫에 붙습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "가중치와 고정 부담액은 어떻게 다른가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "가중치는 비율입니다. 자동(1)이 기본이고 2로 두면 다른 사람의 두 배를 냅니다. 100,000원을 4명이 나누는데 한 사람의 가중치가 2라면 그 사람 40,000원, 나머지 세 사람 20,000원씩입니다. 고정액은 금액을 직접 정하는 방식입니다. 한 사람을 10,000원으로 정하면 그 금액을 먼저 떼고 남은 금액을 다른 사람들이 가중치 비율대로 나눕니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "정산 영수증 이미지와 계좌번호는 어디에 쓰나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "‘정산 영수증 저장’을 누르면 사람별 부담·결제, 보낼 돈 목록, 받는 계좌가 한 장의 PNG 이미지로 만들어집니다. 단톡방에 그대로 올리면 되고, ‘정산 복사’·‘복사’ 버튼으로 카톡에 붙여 넣을 수도 있습니다. 입력한 계좌는 이 기기 브라우저에만 저장되고 서버로 보내지 않습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "인원과 차수는 몇 개까지 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "한 모임에 12명, 차수는 6개(1차~6차)까지 넣을 수 있습니다. 이름은 언제든 고칠 수 있고, 사람을 지우면 그 사람의 참석·부담도 함께 정리됩니다. 입력값은 브라우저에 저장돼 다음에 열어도 그대로 남아 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "입력한 내용은 어디에 저장되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "서버로 보내지 않고 이 기기 브라우저의 저장 공간(localStorage)에만 저장됩니다. 회원가입과 로그인이 없고, 계산도 브라우저 안에서만 이뤄집니다. 화면의 ‘입력 초기화’를 누르거나 브라우저의 사이트 데이터 삭제로 언제든 지울 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "쿠폰·포인트·봉사료가 있으면 금액을 어떻게 넣나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "할인 전 금액이 아니라 실제로 결제한 금액을 차수 금액에 넣습니다. 예를 들어 200,000원 주문에 20,000원 할인 쿠폰을 써서 180,000원이 빠져나갔다면 180,000원을 넣고 4명이면 45,000원씩 냅니다. 봉사료가 붙었다면 포함된 금액을 그대로 적습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "무료인가요? 누가 만드나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "엔빵 계산소는 앱팩(AppFac)이 만든 무료 웹앱입니다. 회원가입·결제 없이 누구나 쓸 수 있고, 광고가 표시될 수 있습니다."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "엔빵 계산소",
+          "item": "https://nbbang-calc.pages.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "자주 묻는 질문",
+          "item": "https://nbbang-calc.pages.dev/faq/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="topbar">
+  <a class="back" href="/">← 계산기</a>
+  <span class="brand">엔빵 계산소</span>
+</header>
+<main class="doc">
+  <h1>자주 묻는 질문</h1>
+  <p class="meta">엔빵 계산소 · 모임 정산 계산기 · 총 14문항</p>
+  <p>모임 회비·더치페이 정산에서 자주 나오는 질문을 모았습니다. 계산기 화면의 버튼 이름을 그대로 안내합니다.</p>
+    <section class="qa" id="q1">
+      <h2>1. 2차에 늦게 온 사람은 어떻게 빼나요?</h2>
+      <p>차수마다 참석자 체크가 따로 있습니다. 2차 항목의 ‘이 자리에 있던 사람’에서 그 자리에 실제로 있던 사람만 체크하면 2차에 없던 사람은 1차 몫만 냅니다. 반대로 1차만 하고 먼저 간 사람은 1차 체크만 남기고 2차에서 체크를 풉니다.</p>
+    </section>
+    <section class="qa" id="q2">
+      <h2>2. 술 안 마신 사람은 얼마나 덜 내나요?</h2>
+      <p>사람 목록에서 이름 옆 버튼을 눌러 ‘술 X’로 바꿔 두고, 해당 차수의 ‘술 안 마신 사람 할인’을 켜면 됩니다. 비율로 정하면 그 차수에서 비음주자의 몫이 정한 비율만큼 줄고 줄어든 금액은 마신 사람들이 나눠 냅니다. 고정 금액으로 정하면 비음주자 1인당 그 금액을 빼고 나머지를 마신 사람들이 나눕니다. 예를 들어 2차 84,000원을 3명이 나누고 비음주자 20% 할인이면 마신 사람 30,000원·비음주자 24,000원이 됩니다.</p>
+    </section>
+    <section class="qa" id="q3">
+      <h2>3. 술 안 마신 사람 할인은 비율과 고정 금액 중 뭘 고르면 되나요?</h2>
+      <p>술값 비중이 큰 모임이면 비율이 계산하기 편하고, ‘맥주 몇 잔만 마셨다’처럼 사람마다 차이가 클 때는 고정 금액이 설명하기 좋습니다. 비율은 비음주자 가중치를 (1 − 비율)로 낮춰 나누고, 고정 금액은 비음주자 몫에서 그 금액을 뺀 뒤 남은 금액을 마신 사람들이 나눕니다. 마시는 사람이 한 명도 없으면 할인을 적용하지 않고 똑같이 나눕니다.</p>
+    </section>
+    <section class="qa" id="q4">
+      <h2>4. 최소 이체 정산은 무엇인가요?</h2>
+      <p>사람마다 ‘낸 돈’과 ‘내야 할 돈’의 차액만 남기고 서로 주고받을 금액을 상계해 이체 횟수를 가장 적게 만드는 방식입니다. 결제자와 참석자가 얽혀도 3~4건이면 정리가 끝납니다. 차수마다 결제자에게 그대로 보내는 방식도 고를 수 있습니다.</p>
+    </section>
+    <section class="qa" id="q5">
+      <h2>5. ‘결제자에게 그대로’ 방식은 언제 쓰나요?</h2>
+      <p>각 차수의 참석자가 그 차수의 결제자에게 돈을 보내는 방식입니다. 같은 사람에게 보내는 돈은 합산되지만 최소 이체처럼 반대 방향 송금을 상계하지는 않아 이체 건수가 늘어납니다. 누가 어느 차수에 얼마를 냈는지 그대로 보여 주고 싶을 때 쓰면 됩니다. 예를 들어 1차 120,000원(민수 결제), 2차 84,000원(지혜 결제)인 기본 예시는 최소 이체 3건이지만 ‘결제자에게 그대로’는 5건이 됩니다.</p>
+    </section>
+    <section class="qa" id="q6">
+      <h2>6. 4,167원 같은 금액이 나오지 않게 할 수 있나요?</h2>
+      <p>정산 방식에서 1원·10원·100원 단위와 버림·반올림을 고르면 됩니다. 차수마다 1/n 금액을 그 단위로 맞추고, 맞추고 남거나 모자란 잔돈은 그 차수의 결제자 몫에 넣습니다. 예를 들어 100,000원을 3명이 나누면 1원 단위는 33,333·33,333·33,334원, 100원 단위 버림은 33,300·33,300·33,400원입니다. 그래서 차수 합계는 실제 결제 금액과 항상 똑같습니다.</p>
+    </section>
+    <section class="qa" id="q7">
+      <h2>7. 밥값만 낸 사람·술값만 낸 사람도 되나요?</h2>
+      <p>차수를 나누면 됩니다. 1차를 밥값, 2차를 술값으로 넣고 각각 결제자와 참석자를 지정하면 밥은 전원이, 술은 그 자리 사람끼리 나눕니다. 한 사람이 두 번 결제했다면 두 차수의 결제자를 같은 사람으로 두면 됩니다.</p>
+    </section>
+    <section class="qa" id="q8">
+      <h2>8. 결제한 사람이 그 차수에 참석하지 않았어도 되나요?</h2>
+      <p>됩니다. 먼저 가서 계산만 하고 온 경우처럼 결제자가 그 차수 참석자에 없어도 결제자로 지정할 수 있습니다. 낸 돈은 인정되고 그 차수 부담은 0원이 됩니다. 이때 잔액이 생기면 그 차수 참석자 중 부담이 가장 큰 사람 몫에 붙습니다.</p>
+    </section>
+    <section class="qa" id="q9">
+      <h2>9. 가중치와 고정 부담액은 어떻게 다른가요?</h2>
+      <p>가중치는 비율입니다. 자동(1)이 기본이고 2로 두면 다른 사람의 두 배를 냅니다. 100,000원을 4명이 나누는데 한 사람의 가중치가 2라면 그 사람 40,000원, 나머지 세 사람 20,000원씩입니다. 고정액은 금액을 직접 정하는 방식입니다. 한 사람을 10,000원으로 정하면 그 금액을 먼저 떼고 남은 금액을 다른 사람들이 가중치 비율대로 나눕니다.</p>
+    </section>
+    <section class="qa" id="q10">
+      <h2>10. 정산 영수증 이미지와 계좌번호는 어디에 쓰나요?</h2>
+      <p>‘정산 영수증 저장’을 누르면 사람별 부담·결제, 보낼 돈 목록, 받는 계좌가 한 장의 PNG 이미지로 만들어집니다. 단톡방에 그대로 올리면 되고, ‘정산 복사’·‘복사’ 버튼으로 카톡에 붙여 넣을 수도 있습니다. 입력한 계좌는 이 기기 브라우저에만 저장되고 서버로 보내지 않습니다.</p>
+    </section>
+    <section class="qa" id="q11">
+      <h2>11. 인원과 차수는 몇 개까지 되나요?</h2>
+      <p>한 모임에 12명, 차수는 6개(1차~6차)까지 넣을 수 있습니다. 이름은 언제든 고칠 수 있고, 사람을 지우면 그 사람의 참석·부담도 함께 정리됩니다. 입력값은 브라우저에 저장돼 다음에 열어도 그대로 남아 있습니다.</p>
+    </section>
+    <section class="qa" id="q12">
+      <h2>12. 입력한 내용은 어디에 저장되나요?</h2>
+      <p>서버로 보내지 않고 이 기기 브라우저의 저장 공간(localStorage)에만 저장됩니다. 회원가입과 로그인이 없고, 계산도 브라우저 안에서만 이뤄집니다. 화면의 ‘입력 초기화’를 누르거나 브라우저의 사이트 데이터 삭제로 언제든 지울 수 있습니다.</p>
+    </section>
+    <section class="qa" id="q13">
+      <h2>13. 쿠폰·포인트·봉사료가 있으면 금액을 어떻게 넣나요?</h2>
+      <p>할인 전 금액이 아니라 실제로 결제한 금액을 차수 금액에 넣습니다. 예를 들어 200,000원 주문에 20,000원 할인 쿠폰을 써서 180,000원이 빠져나갔다면 180,000원을 넣고 4명이면 45,000원씩 냅니다. 봉사료가 붙었다면 포함된 금액을 그대로 적습니다.</p>
+    </section>
+    <section class="qa" id="q14">
+      <h2>14. 무료인가요? 누가 만드나요?</h2>
+      <p>엔빵 계산소는 앱팩(AppFac)이 만든 무료 웹앱입니다. 회원가입·결제 없이 누구나 쓸 수 있고, 광고가 표시될 수 있습니다.</p>
+    </section>
+
+  <div class="note">
+    <p>더 자세한 계산 예시는 <a href="/guide/">모임 정산 가이드</a>에, 서비스 소개와 개인정보 처리는 <a href="/about/">서비스 소개</a>와 <a href="/privacy/">개인정보처리방침</a>에 정리해 두었습니다.</p>
+  </div>
+
+  <p class="related">
+    <a href="/">엔빵 계산소 계산기</a>
+    <a href="/guide/">모임 정산 가이드</a>
+    <a href="/about/">서비스 소개</a>
+    <a href="/privacy/">개인정보처리방침</a>
+    <a href="/terms/">이용약관</a>
+  </p>
+
+  <p class="foot">
+    <a href="/">계산기</a> · <a href="/guide/">정산 가이드</a> · <a href="/about/">서비스 소개</a> · <a href="/terms/">이용약관</a> · <a href="https://appfac.pages.dev/">앱팩 전체 앱</a><br>
+    © 2026 앱팩
+  </p>
+</main>
+</body>
+</html>

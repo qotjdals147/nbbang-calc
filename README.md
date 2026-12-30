@@ -17,6 +17,9 @@
 | `index.html` | 화면·SEO·OG·JSON-LD(WebApplication/Breadcrumb/FAQ)·광고 슬롯 2개 |
 | `styles.css` | 모바일 우선(390px), 고대비 카드형. 외부 웹폰트 없이 시스템 폰트 |
 | `app.js` | 정산 엔진 + UI + 영수증 텍스트/Canvas PNG. 엔진은 `window.Nbbang`으로 노출 |
+| `guide/` | 모임 정산 가이드 (사용 순서, 상황별 예시 7가지, 금액 단위·잔액 처리, 이체 방식, 총무 체크리스트) |
+| `faq/` | 자주 묻는 질문 14문항 (FAQPage JSON-LD) |
+| `about/` | 서비스 소개·계산 원리·개인정보 처리(브라우저 로컬) 안내 |
 | `privacy/`, `terms/` | 개인정보처리방침·이용약관 (운영자 표기: 앱팩 사업자 정보) |
 | `ads.txt`, `robots.txt`, `sitemap.xml`, `og.png` | 애드센스·SEO 세트 |
 | `tools/calc_test.py` | 정산 엔진 테스트(Playwright로 브라우저 안에서 실행) + 퍼징 300회 |
@@ -60,12 +63,12 @@ LD_LIBRARY_PATH=/workspace/lib/usr/lib/x86_64-linux-gnu \
 ## 배포
 
 zip에는 `index.html`, `styles.css`, `app.js`, `ads.txt`, `robots.txt`, `sitemap.xml`, `og.png`,
-`privacy/index.html`, `terms/index.html`만 넣는다(`tools/`·README 제외).
+`guide/index.html`, `faq/index.html`, `about/index.html`, `privacy/index.html`, `terms/index.html`만 넣는다(`tools/`·README 제외).
 
 ```bash
 cd apps/nbbang-calc
-zip -r ../../downloads/nbbang-calc-2026-12-15.zip index.html styles.css app.js ads.txt robots.txt \
-  sitemap.xml og.png privacy/index.html terms/index.html
+zip -r ../../downloads/nbbang-calc-2026-12-30.zip index.html styles.css app.js ads.txt robots.txt \
+  sitemap.xml og.png guide/index.html faq/index.html about/index.html privacy/index.html terms/index.html
 ```
 
 - 최초: Cloudflare 대시보드 → Workers & Pages → `pages/new/upload`(레거시 Pages 흐름) → zip 업로드 → Deploy site

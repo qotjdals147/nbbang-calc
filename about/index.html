@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>서비스 소개와 개인정보 처리 — 엔빵 계산소</title>
+<meta name="description" content="엔빵 계산소가 무엇을 하는 도구인지, 계산이 어떤 순서로 이뤄지는지, 입력한 이름·금액·계좌가 어디에 저장되는지(브라우저 로컬 처리)를 정리했습니다.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://nbbang-calc.pages.dev/about/">
+<meta name="theme-color" content="#0F766E">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="엔빵 계산소">
+<meta property="og:title" content="서비스 소개와 개인정보 처리 — 엔빵 계산소">
+<meta property="og:description" content="모임 정산 계산기 엔빵 계산소의 기능, 계산 원리, 브라우저 로컬 처리 방식을 안내합니다.">
+<meta property="og:url" content="https://nbbang-calc.pages.dev/about/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://nbbang-calc.pages.dev/og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230F766E'/%3E%3Ctext x='50' y='73' font-family='-apple-system,Apple SD Gothic Neo,sans-serif' font-size='50' font-weight='800' fill='%23fff' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="/styles.css">
+<style>
+.doc{max-width:700px;margin:0 auto;padding:20px 16px 70px}
+.doc h1{font-size:clamp(1.6rem,6.5vw,2.1rem);margin:0 0 6px;font-weight:900;letter-spacing:-.8px;line-height:1.2}
+.doc .meta{color:var(--muted);font-size:13px;margin:0 0 22px}
+.doc h2{font-size:1.08rem;margin:28px 0 8px;padding-top:16px;border-top:1px solid var(--line);font-weight:900;letter-spacing:-.3px}
+.doc p,.doc li{font-size:14.5px;color:var(--sub);word-break:keep-all;line-height:1.7}
+.doc p{margin:0 0 10px}
+.doc ul,.doc ol{padding-left:20px;margin:0 0 12px}
+.doc li{margin-bottom:5px}
+.doc b,.doc strong{color:var(--ink)}
+.doc a{color:var(--accent);font-weight:600}
+.doc .note{background:#f7f9fb;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;margin:14px 0}
+.doc .note p:last-child{margin-bottom:0}
+.doc table{width:100%;border-collapse:collapse;margin:10px 0 16px;font-size:13px;table-layout:fixed}
+.doc th,.doc td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;color:var(--sub)}
+.doc th{background:#f4f6f8;color:var(--ink);font-size:12.5px;width:30%}
+.doc .related{display:flex;flex-wrap:wrap;gap:6px 14px;margin:10px 0 0;font-size:14px;font-weight:800}
+.doc .related a{text-decoration:none}
+.doc .foot{margin-top:32px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;line-height:1.9}
+.topbar .back,.topbar .brand{text-decoration:none}
+.foot{max-width:none;text-align:left;padding:0}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "AboutPage",
+      "name": "서비스 소개와 개인정보 처리 — 엔빵 계산소",
+      "description": "모임 정산 계산기 엔빵 계산소의 기능, 계산 원리, 브라우저 로컬 처리 방식을 안내합니다.",
+      "url": "https://nbbang-calc.pages.dev/about/",
+      "inLanguage": "ko-KR",
+      "isPartOf": { "@type": "WebApplication", "name": "엔빵 계산소", "url": "https://nbbang-calc.pages.dev/" },
+      "publisher": { "@type": "Organization", "name": "앱팩", "url": "https://appfac.pages.dev/" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "엔빵 계산소", "item": "https://nbbang-calc.pages.dev/" },
+        { "@type": "ListItem", "position": 2, "name": "서비스 소개", "item": "https://nbbang-calc.pages.dev/about/" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="topbar">
+  <a class="back" href="/">← 계산기</a>
+  <span class="brand">엔빵 계산소</span>
+</header>
+<main class="doc">
+  <h1>서비스 소개</h1>
+  <p class="meta">엔빵 계산소 · 앱팩(AppFac) · 2026년 12월 30일 기준</p>
+
+  <p><b>엔빵 계산소</b>는 모임에서 1차·2차·3차로 나눠 결제한 금액을 그 자리에 있던 사람 기준으로 나누고, 술 안 마신 사람 할인·사람별 가중치·고정 부담액·금액 단위 절사를 반영해 <b>누가 누구에게 얼마를 보낼지</b> 정리해 주는 무료 웹 계산기입니다. 앱팩(AppFac)이 운영합니다.</p>
+
+  <h2>어떤 모임에 쓰나요</h2>
+  <ul>
+    <li>1차는 밥, 2차는 술로 나눠 결제하고 계산한 사람이 서로 다를 때</li>
+    <li>2차에 늦게 온 사람, 1차만 참석하고 먼저 간 사람이 섞여 있을 때</li>
+    <li>술을 안 마신 사람의 몫을 따로 줄여야 할 때</li>
+    <li>안주 위주로 먹은 사람 등 한두 사람의 부담을 다르게 정하고 싶을 때</li>
+    <li>동호회 회비, MT·여행 경비처럼 여러 차례 결제가 이어질 때</li>
+  </ul>
+
+  <h2>주요 기능</h2>
+  <ul>
+    <li><b>차수별 관리</b> — 차수(최대 6차)마다 금액, 결제자, 그 자리에 있던 사람을 따로 정합니다. 늦참자는 앞 차수에서, 조기 귀가자는 뒤 차수에서 자동으로 빠집니다.</li>
+    <li><b>술 안 마신 사람 할인</b> — 비율(%) 또는 비음주자 1인당 고정 금액. 마시는 사람이 없으면 할인 없이 똑같이 나눕니다.</li>
+    <li><b>사람별 부담 조정</b> — 참석자마다 자동(가중치 1) · 가중치(0.5·2 등) · 고정액을 고릅니다. 고정액을 먼저 떼고 남은 금액을 가중치 비율로 나눕니다.</li>
+    <li><b>금액 단위</b> — 1원·10원·100원, 끝자리 버림·반올림. 차수마다 단위에 맞추고 남거나 모자란 잔액은 그 차수의 결제자 몫에 넣어 합계가 실제 결제 금액과 일치합니다.</li>
+    <li><b>이체 방식</b> — ‘최소 이체’(주고받을 돈을 상계해 이체 건수 최소) 또는 ‘결제자에게 그대로’(차수별 결제자에게 송금) 중 선택.</li>
+    <li><b>공유</b> — 정산 영수증 PNG 이미지 저장, 정산 내용 전체 복사, 보낼 돈 한 줄 복사, 계좌번호 복사.</li>
+    <li><b>한도</b> — 한 모임에 12명, 차수 6개까지.</li>
+  </ul>
+
+  <h2>계산은 이 순서로 이뤄집니다</h2>
+  <ol>
+    <li>차수마다 ‘이 자리에 있던 사람’만 그 차수 금액을 부담합니다.</li>
+    <li>고정 부담액이 있는 사람은 그 금액을 먼저 떼고, 남은 금액을 나머지 사람이 가중치 비율대로 나눕니다.</li>
+    <li>술 안 마신 사람 할인을 켜면 비율일 때 비음주자의 가중치를 (1 − 비율)로 낮추고, 고정 금액일 때는 비음주자 몫에서 그 금액을 빼서 마신 사람들이 나눠 냅니다.</li>
+    <li>차수마다 참석자 수로 나눈 금액을 선택한 단위(1원·10원·100원)로 버리거나 반올림하고, 남거나 모자란 잔액은 그 차수의 결제자 몫에 넣습니다.</li>
+    <li>사람별 차액(결제 − 부담)을 구한 뒤, ‘최소 이체’면 서로 주고받을 금액을 상계해 가장 적은 건수로 정리합니다.</li>
+  </ol>
+
+  <h2>입력한 정보는 어디에 저장되나요</h2>
+  <p>회원가입·로그인·결제 정보를 받지 않습니다. <b>계산과 영수증 이미지 생성은 모두 이 기기 브라우저 안에서만</b> 이뤄지고, 입력값은 서버로 전송되지 않습니다.</p>
+  <table>
+    <tr><th>저장되는 값</th><td>모임 이름, 사람 이름과 술 여부, 차수별 금액·결제자·참석자, 할인·조정 값, 금액 단위·이체 방식</td></tr>
+    <tr><th>저장 위치</th><td>이 브라우저의 로컬 저장 공간(localStorage, 키 <code>ap_nbbang_state_v1</code>)</td></tr>
+    <tr><th>계좌 정보</th><td>은행·예금주·계좌번호(선택 입력)는 <code>ap_nbbang_account_v1</code>에만 저장. 서버 전송 없음</td></tr>
+    <tr><th>지우는 방법</th><td>화면의 ‘입력 초기화’를 누르거나, 브라우저 설정의 ‘사이트 데이터 삭제’</td></tr>
+  </table>
+  <p>계산 결과와 영수증 이미지도 기기에서만 만들어집니다. ‘정산 영수증 저장’으로 받은 PNG 파일은 기기의 다운로드 폴더나 사진첩에 남고, 단톡방에 올리기 전까지 다른 곳으로 전송되지 않습니다.</p>
+
+  <h2>광고와 방문 통계</h2>
+  <ul>
+    <li>서비스 운영을 위해 <b>Google AdSense</b> 광고가 표시될 수 있습니다. 광고 쿠키와 맞춤 광고 중지 방법은 <a href="/privacy/">개인정보처리방침</a>에 안내합니다.</li>
+    <li>방문 통계는 <b>Cloudflare Web Analytics</b>로 집계합니다. 쿠키를 사용하지 않는 집계 방식입니다.</li>
+    <li>사이트는 Cloudflare Pages에서 호스팅됩니다.</li>
+  </ul>
+
+  <h2>이용 안내</h2>
+  <ul>
+    <li>무료이며 회원가입·앱 설치가 없습니다. 브라우저가 있으면 휴대폰·PC 모두에서 쓸 수 있습니다.</li>
+    <li>계산 결과는 참고용입니다. 실제 결제·환불·세금 처리는 거래처의 영수증과 약관을 기준으로 확인하세요.</li>
+    <li>운영: 앱팩(AppFac) — <a href="https://appfac.pages.dev/">앱팩 전체 앱</a></li>
+    <li>운영자 문의처는 <a href="/privacy/">개인정보처리방침</a> 하단에 안내하고 있습니다.</li>
+  </ul>
+
+  <p class="related">
+    <a href="/">엔빵 계산소 계산기</a>
+    <a href="/guide/">모임 정산 가이드</a>
+    <a href="/faq/">자주 묻는 질문</a>
+    <a href="/privacy/">개인정보처리방침</a>
+    <a href="/terms/">이용약관</a>
+  </p>
+
+  <p class="foot">
+    <a href="/">계산기</a> · <a href="/guide/">정산 가이드</a> · <a href="/faq/">자주 묻는 질문</a> · <a href="/privacy/">개인정보처리방침</a> · <a href="/terms/">이용약관</a> · <a href="https://appfac.pages.dev/">앱팩 전체 앱</a><br>
+    © 2026 앱팩
+  </p>
+</main>
+</body>
+</html>

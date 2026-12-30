@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>모임 정산 가이드 — 차수별 예시·금액 단위·총무 체크리스트 | 엔빵 계산소</title>
+<meta name="description" content="1차·2차·3차 모임비를 참석자별로 나누는 방법과 술 안 마신 사람 할인, 늦참·조기 귀가, 쿠폰·할인 반영, 100원 단위 잔액 처리까지 예시로 정리한 엔빵 계산소 사용 가이드.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://nbbang-calc.pages.dev/guide/">
+<meta name="theme-color" content="#0F766E">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="엔빵 계산소">
+<meta property="og:title" content="모임 정산 가이드 — 상황별 예시와 총무 체크리스트">
+<meta property="og:description" content="1차·2차 차등 정산, 술 안 마신 사람 할인, 늦참·조기 귀가, 쿠폰 반영, 잔액 처리까지 예시로 정리했습니다.">
+<meta property="og:url" content="https://nbbang-calc.pages.dev/guide/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://nbbang-calc.pages.dev/og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230F766E'/%3E%3Ctext x='50' y='73' font-family='-apple-system,Apple SD Gothic Neo,sans-serif' font-size='50' font-weight='800' fill='%23fff' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="/styles.css">
+<style>
+.doc{max-width:700px;margin:0 auto;padding:20px 16px 70px}
+.doc h1{font-size:clamp(1.6rem,6.5vw,2.1rem);margin:0 0 6px;font-weight:900;letter-spacing:-.8px;line-height:1.2}
+.doc .meta{color:var(--muted);font-size:13px;margin:0 0 22px}
+.doc h2{font-size:1.08rem;margin:28px 0 8px;padding-top:16px;border-top:1px solid var(--line);font-weight:900;letter-spacing:-.3px}
+.doc h3{font-size:1rem;margin:18px 0 6px;font-weight:900;letter-spacing:-.2px}
+.doc p,.doc li{font-size:14.5px;color:var(--sub);word-break:keep-all;line-height:1.7}
+.doc p{margin:0 0 10px}
+.doc ul,.doc ol{padding-left:20px;margin:0 0 12px}
+.doc li{margin-bottom:5px}
+.doc b,.doc strong{color:var(--ink)}
+.doc a{color:var(--accent);font-weight:600}
+.doc .note{background:#f7f9fb;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;margin:14px 0}
+.doc .note p:last-child{margin-bottom:0}
+.doc .ex{border:1.5px solid var(--line);border-radius:12px;background:#fbfcfd;padding:13px 14px;margin:0 0 10px}
+.doc .ex h3{margin:0 0 6px;font-size:15px}
+.doc .ex p{margin:0 0 5px;font-size:14px}
+.doc .ex p:last-child{margin-bottom:0}
+.doc .ex .ex-res{color:var(--ink);font-weight:700}
+.doc ul.checks{list-style:none;padding-left:0}
+.doc ul.checks li{position:relative;padding-left:22px}
+.doc ul.checks li::before{content:"✓";position:absolute;left:0;top:0;color:var(--accent);font-weight:900}
+.doc .related{display:flex;flex-wrap:wrap;gap:6px 14px;margin:10px 0 0;font-size:14px;font-weight:800}
+.doc .related a{text-decoration:none}
+.doc .foot{margin-top:32px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;line-height:1.9}
+.topbar .back,.topbar .brand{text-decoration:none}
+.foot{max-width:none;text-align:left;padding:0}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "모임 정산 가이드 — 차수별 예시와 총무 체크리스트",
+      "description": "1차·2차·3차 모임비를 참석자별로 나누는 방법과 술 안 마신 사람 할인, 늦참·조기 귀가, 쿠폰 반영, 잔액 처리까지 예시로 정리한 엔빵 계산소 사용 가이드.",
+      "inLanguage": "ko-KR",
+      "datePublished": "2026-12-30",
+      "dateModified": "2026-12-30",
+      "url": "https://nbbang-calc.pages.dev/guide/",
+      "mainEntityOfPage": "https://nbbang-calc.pages.dev/guide/",
+      "author": { "@type": "Organization", "name": "앱팩", "url": "https://appfac.pages.dev/" },
+      "publisher": { "@type": "Organization", "name": "앱팩", "url": "https://appfac.pages.dev/" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "엔빵 계산소", "item": "https://nbbang-calc.pages.dev/" },
+        { "@type": "ListItem", "position": 2, "name": "모임 정산 가이드", "item": "https://nbbang-calc.pages.dev/guide/" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="topbar">
+  <a class="back" href="/">← 계산기</a>
+  <span class="brand">엔빵 계산소</span>
+</header>
+<main class="doc">
+  <h1>모임 정산 가이드</h1>
+  <p class="meta">엔빵 계산소 · 2026년 12월 30일 기준</p>
+  <p>회식이나 모임이 끝난 뒤 총무가 가장 오래 붙잡는 일이 정산입니다. 1차는 한 사람이, 2차는 다른 사람이 결제했고, 중간에 온 사람과 먼저 간 사람이 섞여 있으면 계산기가 있어도 어디서부터 손대야 할지 헷갈립니다. 이 글에서는 엔빵 계산소에 무엇을 어떤 순서로 넣고, 결과를 어떻게 읽는지 예시와 함께 정리했습니다. 예시의 금액은 모두 엔빵 계산소에 그대로 입력했을 때 나오는 결과입니다.</p>
+
+  <h2>1. 엔빵 계산소 사용 순서</h2>
+  <ol>
+    <li><b>함께한 사람을 넣습니다.</b> ‘함께한 사람’에서 이름을 실제 이름으로 고치고, 술을 안 마신 사람은 이름 옆 <b>술 O</b> 버튼을 눌러 <b>술 X</b>로 바꿉니다. 한 모임에 12명까지 넣을 수 있습니다.</li>
+    <li><b>차수별 금액과 결제자를 정합니다.</b> ‘차수별 금액’에서 1차·2차 금액을 적고, <b>결제자</b>에서 그 차수를 실제로 계산한 사람을 고릅니다. 차수는 6개까지 만들 수 있습니다.</li>
+    <li><b>그 자리에 있던 사람만 체크합니다.</b> <b>이 자리에 있던 사람</b>에서 해당 차수에 실제로 있던 사람만 남깁니다. 늦게 온 사람은 앞 차수에서, 먼저 간 사람은 뒤 차수에서 체크를 풉니다.</li>
+    <li><b>술값과 부담 차이를 조정합니다.</b> 차수마다 <b>술값·부담 차등</b>을 펼쳐 <b>술 안 마신 사람 할인</b>을 켜고 비율(%)이나 1인당 고정 금액을 정합니다. 안주를 거의 안 먹은 사람은 같은 곳의 <b>사람별 부담 조정</b>에서 <b>고정액</b> 또는 <b>가중치</b>로 따로 정할 수 있습니다.</li>
+    <li><b>금액 단위와 이체 방식을 고릅니다.</b> ‘정산 방식’에서 1원·10원·100원 중 단위와 버림·반올림을 고르고, <b>최소 이체</b> 또는 <b>결제자에게 그대로</b> 중 하나를 고릅니다. 값을 바꾸면 결과가 바로 다시 계산됩니다.</li>
+    <li><b>결과를 저장하고 공유합니다.</b> <b>사람별 정산</b> 표에서 부담·결제·차액을 확인하고, <b>보낼 돈</b> 목록의 복사 버튼으로 한 줄씩 복사하거나 <b>정산 영수증 저장</b>으로 PNG 이미지를 만들어 단톡방에 올립니다. 받는 계좌를 넣어 두면 영수증에 함께 들어갑니다.</li>
+  </ol>
+
+  <h2>2. 상황별 정산 예시</h2>
+  <p>아래 예시는 모두 100원 단위 버림, 최소 이체 기준입니다. 예시 인물은 민수·지혜·준호·서연 네 명입니다.</p>
+
+  <section class="ex">
+    <h3>예시 1 — 1차 4명, 2차 3명, 술 안 마신 사람 20% 할인</h3>
+    <p><b>상황:</b> 1차 120,000원은 민수가 4명이서 먹고 결제했습니다. 2차 84,000원은 지혜가 결제했고 서연은 먼저 귀가해 민수·지혜·준호만 참석했습니다. 준호는 술을 안 마셔 2차에 20% 할인을 켰습니다.</p>
+    <p><b>계산:</b> 1차는 120,000 ÷ 4 = 1인 30,000원. 2차는 마신 사람 가중치 1, 비음주자 준호 0.8을 적용해 84,000 ÷ 2.8 = 30,000원 → 마신 두 사람 30,000원, 준호 24,000원.</p>
+    <p class="ex-res">결과: 부담은 민수 60,000원, 지혜 60,000원, 준호 54,000원, 서연 30,000원(합계 204,000원). 보낼 돈은 준호→민수 54,000원, 서연→민수 6,000원, 서연→지혜 24,000원 3건.</p>
+  </section>
+
+  <section class="ex">
+    <h3>예시 2 — 3차까지 이어지고 중간에 빠지는 사람이 있는 모임</h3>
+    <p><b>상황:</b> 1차 150,000원은 민수 결제·4명. 2차 80,000원은 지혜 결제·민수·지혜·준호(서연은 1차 후 귀가). 3차 60,000원은 민수 결제·민수·지혜(준호는 2차 후 귀가).</p>
+    <p><b>계산:</b> 1차 150,000 ÷ 4 = 37,500원. 2차 80,000 ÷ 3 = 26,666.67원 → 100원 버림 26,600원씩, 버림으로 남은 200원은 결제자 지혜 몫이 되어 26,800원. 3차 60,000 ÷ 2 = 30,000원.</p>
+    <p class="ex-res">결과: 부담은 민수 94,100원, 지혜 94,300원, 준호 64,100원, 서연 37,500원(합계 290,000원). 보낼 돈은 준호→민수 64,100원, 서연→민수 37,500원, 지혜→민수 14,300원 3건.</p>
+  </section>
+
+  <section class="ex">
+    <h3>예시 3 — 술 안 마신 사람에게 고정 금액으로 할인</h3>
+    <p><b>상황:</b> 2차 120,000원을 민수가 결제, 4명 참석, 준호는 술 X. ‘술 안 마신 사람 할인’을 비율이 아니라 <b>고정 금액</b> 15,000원으로 정했습니다.</p>
+    <p><b>계산:</b> 비음주자 1인당 15,000원을 빼면 준호 15,000원, 남은 105,000원을 마신 3명이 35,000원씩.</p>
+    <p class="ex-res">결과: 민수·지혜·서연 35,000원, 준호 15,000원. 보낼 돈은 지혜→민수 35,000원, 서연→민수 35,000원, 준호→민수 15,000원 3건.</p>
+  </section>
+
+  <section class="ex">
+    <h3>예시 4 — 한 사람만 고정 부담액, 남는 100원은 결제자 몫</h3>
+    <p><b>상황:</b> 1차 200,000원을 민수가 결제, 4명 참석. 준호는 안주 위주로 먹어 ‘사람별 부담 조정’에서 고정액 10,000원으로 정했습니다.</p>
+    <p><b>계산:</b> 200,000 − 10,000 = 190,000원을 3명이 나눠 63,333.33원 → 100원 버림 63,300원씩. 버림으로 남은 100원은 그 차수 결제자인 민수 몫에 붙어 63,400원.</p>
+    <p class="ex-res">결과: 민수 63,400원, 지혜 63,300원, 서연 63,300원, 준호 10,000원(합계 200,000원). 보낼 돈은 지혜→민수 63,300원, 서연→민수 63,300원, 준호→민수 10,000원 3건.</p>
+  </section>
+
+  <section class="ex">
+    <h3>예시 5 — 쿠폰·할인을 쓴 영수증</h3>
+    <p><b>상황:</b> 4명이 1차로 200,000원어치를 주문하고 20,000원 할인 쿠폰을 써서 카드로 180,000원만 결제했습니다.</p>
+    <p><b>방법:</b> ‘1차 금액’에는 주문 금액 200,000원이 아니라 <b>실제 결제한 180,000원</b>을 넣습니다. 봉사료나 배달비가 붙었다면 모두 붙은 실제 결제 금액을 그대로 적습니다.</p>
+    <p class="ex-res">결과: 4명이면 1인 45,000원. 보낼 돈은 지혜→민수 45,000원, 준호→민수 45,000원, 서연→민수 45,000원 3건.</p>
+  </section>
+
+  <section class="ex">
+    <h3>예시 6 — 가중치로 사람별 몫을 2배로</h3>
+    <p><b>상황:</b> 1차 100,000원을 민수가 결제, 4명 참석. 민수가 술과 안주를 더 먹었다고 보고 ‘사람별 부담 조정’에서 민수를 <b>가중치</b> 2로, 나머지 3명은 자동(1)으로 두었습니다.</p>
+    <p><b>계산:</b> 가중치 합은 2+1+1+1=5. 100,000 ÷ 5 = 20,000원이므로 민수 40,000원, 지혜·준호·서연 각 20,000원.</p>
+    <p class="ex-res">결과: 보낼 돈은 지혜→민수 20,000원, 준호→민수 20,000원, 서연→민수 20,000원 3건.</p>
+  </section>
+
+  <section class="ex">
+    <h3>예시 7 — 결제한 사람이 그 차수에 없었던 경우</h3>
+    <p><b>상황:</b> 1차 90,000원을 민수가 결제했지만 그 자리에는 지혜와 준호만 있었습니다. 결제자는 민수, ‘이 자리에 있던 사람’은 지혜·준호만 체크합니다.</p>
+    <p><b>계산:</b> 지혜 45,000원, 준호 45,000원. 민수는 낸 돈 90,000원이 인정되고 그 차수 부담은 0원입니다.</p>
+    <p class="ex-res">결과: 보낼 돈은 지혜→민수 45,000원, 준호→민수 45,000원 2건.</p>
+  </section>
+
+  <h2>3. 금액 단위와 잔액 처리</h2>
+  <p>‘정산 방식’에서 <b>금액 단위</b>는 1원·10원·100원, <b>끝자리 처리</b>는 버림·반올림을 고를 수 있습니다(1,000원 단위와 올림 옵션은 없습니다). 차수마다 참석자 수로 나눈 금액을 단위에 맞추고, 남거나 모자란 잔액은 그 차수의 결제자 몫에 넣습니다. 그래서 차수별 부담 합계는 실제 결제 금액과 항상 같습니다.</p>
+  <ul>
+    <li><b>100,000원 ÷ 3명</b> — 1원 단위: 33,333원·33,333원·33,334원(결제자) / 10원 단위 버림: 33,330원·33,330원·33,340원(결제자) / 100원 단위 버림: 33,300원·33,300원·33,400원(결제자)</li>
+    <li><b>50,000원 ÷ 3명</b> — 100원 단위 버림: 16,600원·16,600원·16,800원(결제자 +200원) / 100원 단위 반올림: 16,700원·16,700원·16,600원(결제자 −100원)</li>
+    <li><b>1,000원 단위로 떨어뜨리려면</b> — 100원 단위 버림을 고른 뒤, 100,000원을 3명이 나누는 경우라면 두 사람을 ‘사람별 부담 조정’에서 고정액 33,000원처럼 1,000원 단위로 넣으세요. 남은 34,000원이 결제자 몫이 되어 전원이 1,000원 단위로 정리됩니다.</li>
+    <li><b>반올림이 유리할 때와 불리할 때</b> — 50,000원 ÷ 3명 100원 반올림처럼 합계가 결제 금액보다 100원 커지면 그 차액을 결제자 몫에서 뺍니다. 버림은 반대로 남는 금액이 결제자 몫에 더해집니다. 누가 결제했는지에 따라 100~200원 차이가 나므로, 정산 전에 ‘사람별 정산’ 표의 합계를 한 번 보면 됩니다.</li>
+  </ul>
+
+  <h2>4. 이체 방식 두 가지</h2>
+  <h3>최소 이체(기본)</h3>
+  <p>사람별 차액(결제 − 부담)만 남기고, 받을 사람과 보낼 사람을 큰 금액끼리 맞붙여 이체 건수를 가장 적게 만듭니다. 예시 1에서는 준호→민수 54,000원, 서연→민수 6,000원, 서연→지혜 24,000원 <b>3건</b>이면 끝납니다.</p>
+  <h3>결제자에게 그대로</h3>
+  <p>차수마다 참석자가 그 차수의 결제자에게 보내고, 같은 사람에게 보내는 돈은 합칩니다. 예시 1과 같은 조건에서는 지혜→민수 30,000원, 준호→민수 30,000원, 서연→민수 30,000원, 민수→지혜 30,000원, 준호→지혜 24,000원으로 <b>5건</b>이 됩니다. 누가 어느 차수에 얼마를 냈는지 그대로 보여 주고 싶을 때 고르면 됩니다.</p>
+
+  <h2>5. 총무가 실수 줄이는 체크리스트</h2>
+  <ul class="checks">
+    <li>카드 승인 문자·영수증의 <b>실제 결제 금액</b>(쿠폰·포인트·봉사료 반영 후)을 적습니다.</li>
+    <li>차수를 추가하면 참석자가 전원 체크된 상태로 시작합니다. 그 자리에 없던 사람은 체크를 풉니다.</li>
+    <li>사람을 추가하면 이미 만든 차수에도 자동으로 참석 체크됩니다. 해당하지 않는 차수는 직접 풉니다.</li>
+    <li>술 안 마신 사람 이름 옆을 <b>술 X</b>로 바꾼 뒤, 술을 마신 차수에만 할인을 켭니다.</li>
+    <li>결제자가 그 자리에 없어도 결제자로 지정할 수 있습니다. 낸 돈은 인정되고 부담은 0원입니다.</li>
+    <li><b>입력 초기화</b>는 되돌릴 수 없습니다. 필요하면 <b>정산 영수증 저장</b>으로 먼저 이미지를 남겨 둡니다.</li>
+    <li>영수증 이미지를 단톡방에 올린 뒤, <b>보낼 돈</b> 목록대로 입금을 확인합니다.</li>
+  </ul>
+
+  <div class="note">
+    <p>입력한 모임 이름·이름·금액·계좌는 이 기기 브라우저에만 저장되며 서버로 전송되지 않습니다. 자세한 내용은 <a href="/about/">서비스 소개</a>와 <a href="/privacy/">개인정보처리방침</a>에서 확인할 수 있습니다.</p>
+  </div>
+
+  <h2>6. 함께 보면 좋은 페이지</h2>
+  <p class="related">
+    <a href="/">엔빵 계산소 계산기</a>
+    <a href="/faq/">자주 묻는 질문</a>
+    <a href="/about/">서비스 소개</a>
+    <a href="/privacy/">개인정보처리방침</a>
+    <a href="/terms/">이용약관</a>
+  </p>
+
+  <p class="foot">
+    <a href="/">계산기</a> · <a href="/faq/">자주 묻는 질문</a> · <a href="/about/">서비스 소개</a> · <a href="/terms/">이용약관</a> · <a href="https://appfac.pages.dev/">앱팩 전체 앱</a><br>
+    © 2026 앱팩
+  </p>
+</main>
+</body>
+</html>
